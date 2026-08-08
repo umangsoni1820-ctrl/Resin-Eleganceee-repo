@@ -167,9 +167,7 @@ export default function Home() {
                   <p className="text-sm font-semibold text-gold">{item.price}</p>
                   <p className="mt-3 min-h-20 text-sm leading-6 text-coal/70">{item.text}</p>
                   <a
-                    href={getWhatsAppUrl(`Hi Resin Eleganceee, I want to ask about ${item.name}.`)}
-                    target="_blank"
-                    rel="noreferrer"
+                    href="#order"
                     className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-ink transition hover:text-rose"
                   >
                     Ask about this
